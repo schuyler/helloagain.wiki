@@ -1,0 +1,9 @@
+- Helloagain is meant to help make keeping up with meaningful social relationships as easy and frictionless as possible. The user's experience must be clean, seamless, and intuitive.
+- Unlike other contact management apps, helloagain is about helping you stay connected to the people you care about whom you contact the least.
+- Helloagain is not meant to keep track of the people you already talk to on a regular basis - you don't need its help with those folks. (Although there shouldn't be a reason not to use it that way too?)
+- Helloagain should try very gently to instill a habit of keeping up social contacts, to help users maintain social activity as an integral part of their lives (with or without the app itself).
+- Helloagain shouldn't require a lot of thought. As few decisions as possible and no actual numbers to select. "Every few weeks" > "Every 3 weeks"
+- Helloagain should actively avoid doing anything that would make a user avoid using it - it shouldn't induce guilt, it shouldn't nag, and it should never show dates in the future that a user might feel bad about missing.
+- Helloagain is a means to an end - using the app shouldn't be made an end in itself. The app should actively avoid seeming intrusive.
+- People have a right to keep their social interactions private. Data must be protected from the eyes of others at all costs.
+- Human relationships make life worth living. The best parts of human relationships enrich our lives through joy and intimacy and gratitude. Everything about the app should emphasize these facts and make them more present in our daily existence.
