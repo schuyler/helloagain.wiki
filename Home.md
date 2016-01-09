@@ -1,4 +1,4 @@
-The purpose of *helloagain* is remind us to contact those who matter to us most, so we can better maintain our relationships with them.
+The purpose of *helloagain* is remind us to stay in touch with the people who matter to us most.
 
 * [[Design Goals]]
 * [[Basic User Stories]]
