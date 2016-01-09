@@ -1,0 +1,7 @@
+- allow the app to adjust reminder cycles based on how often I actually contact each friend, so that I don't have to do it explicitly
+- pause all helloagain reminders for a week, for those times when I just can't even
+- have contact updates set based on phone and messaging interactions, so that I don’t have to do it manually
+- have “met in person” times set based on calendar interactions, so that I don’t have to do that manually either
+- earn badges because gamification
+- integrate with messaging apps to provide single-click interaction with contacts
+- integration with FB contacts, other social networks
